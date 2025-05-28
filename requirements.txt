@@ -1,0 +1,28 @@
+# Temel Kütüphaneler
+opencv-python
+numpy
+Pillow
+# tkinter - Python ile birlikte gelir, ayrıca kurulum gerekmez
+
+# YOLO için
+ultralytics
+torch
+torchvision
+
+# Yüz Tanıma için
+insightface
+scikit-learn
+onnxruntime
+
+# GPU desteği için (opsiyonel)
+onnxruntime-gpu  # CUDA kurulu sistemler için
+
+# Performans için
+matplotlib
+pandas
+
+# Ek Bağımlılıklar (CV ortamınızda mevcut)
+scipy
+seaborn
+tqdm
+pyyaml

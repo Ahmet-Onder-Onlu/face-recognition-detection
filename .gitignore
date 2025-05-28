@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+.tox/
+dist/
+build/
+*.so
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# YOLO Model Files
+*.pt  # YOLO modelleri genellikle .pt uzantılıdır. Bunları depoya dahil etmemek iyidir.
+
+# OpenCV
+*.mp4 # Video kayıtları
+*.avi # Video kayıtları
+
+# Tkinter
+*.tcl # Tkinter cache dosyaları
+
+# Logs
+*.log
+logs/
+
+# Miscellaneous
+.DS_Store # macOS
+Thumbs.db # Windows
